@@ -12,7 +12,10 @@
 
 *A research project exploring short-form video habits, screen time, and
 human attention.*
-:::
+
+**Read the paper:** [FocusLens: Short-Form Video Habits and Human Attention](https://abdalrhman05.github.io/FocusLens-AI/) ([PDF](https://abdalrhman05.github.io/FocusLens-AI/FocusLens_Research_Paper.pdf))
+
+Abdalrhman Jehad, 2026. Preprint, not peer reviewed.
 
 ------------------------------------------------------------------------
 
@@ -107,26 +110,18 @@ as personal context, not as scientific proof.
 ## 📁 Repository Structure
 
 ``` text
-FOCUSLENS/
+FocusLens-AI/
 ├── README.md
+├── index.html
+├── FocusLens_Research_Paper.pdf
 ├── FocusLens_Research_Paper.docx
 ├── focuslens_research_v2.ipynb
-└── figures/
-    ├── fig01_distributions.png
-    ├── fig02_corr_bar.png
-    ├── fig03_corr_heatmap.png
-    ├── fig04_scatter_screen_cognitive.png
-    ├── fig05_binned_means.png
-    ├── fig06_boxplot_groups.png
-    ├── fig07_social_media_by_addiction.png
-    ├── fig08_addiction_group_means.png
-    ├── fig09_load_vs_sleep_deficit.png
-    ├── fig10_screen_by_stress.png
-    └── fig11_digital_load_categories.png
+├── human_cognitive_performance.csv
+├── Smartphone_Usage_And_Addiction_Analysis_7500_Rows.csv
+└── Mobile_Usage_Screentime_Dataset_.xlsx
 ```
 
-*Adjust the file and folder names above to match the final contents of
-your GitHub repository.*
+Running the notebook also creates a `figures/` folder with the 11 figures.
 
 ## ▶️ Reproducibility
 
@@ -177,4 +172,3 @@ habits, attention, and the quality of the data we use to study them.
 ### ⭐ If you find this project interesting, feel free to explore the repository and share your thoughts.
 
 *FOCUSLENS --- bringing data and digital wellbeing into focus.*
-:::
